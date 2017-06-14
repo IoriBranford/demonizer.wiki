@@ -1,3 +1,7 @@
+## Warning
+
+This page describes content that is best experienced in-game. Read with caution.
+
 ## Intro
 
 *1 paragraph description of the game. Describe your game in as few words as possible, as if you only had seven seconds to explain it to somebody. Attempt to capture the feel of the game - general enthusiasm ("This is a fantastic and exciting 3D platforming game!") is less valuable than text written in-theme, such as:*
