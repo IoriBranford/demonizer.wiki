@@ -85,9 +85,31 @@ Very early the next morning [Player] visits the garden where she met [Lover]. Sh
 
 *2-3 paragraphs describing the artistic style and feel. Cover actual in-game art, UI and menus and sound. Mocked up screenshots are preferred, if not, reference art.*
 
-Visual: Overall fantastic and colorful. In-game world is "16-bit" pixel art (see Final Fantasy 6). Close-ups of characters and environments are realistically proportioned but otherwise idealized (see Takeshi Obata, Tsutomu Nihei).
+### Visual
+Overall fantastic and colorful. Diverse and saturated palette; cartoon shading with few shadows and minimal surface detail.
 
-Audio: FM synth is strongly preferred. Sharp and hard-hitting combat SFX. 90s rock-and-roll inspired soundtrack.
+Game graphics are early-to-mid-90s arcade and console style pixel art. In-game characters may be slightly super-deformed for better visibility. See:
+
+* [Final Fantasy 6](http://www.mobygames.com/game/snes/final-fantasy-iii__/screenshots)
+* [Undeadline](http://www.mobygames.com/game/undead-line/screenshots)
+* [Mahou Daisakusen](http://www.mobygames.com/game/arcade/sorcer-striker/screenshots)
+
+Character and environment close-ups are idealized, but shapes and proportions are realistic or semi-realistic. See:
+
+* [Hiroya Oku](http://www.zerochan.net/Oku+Hiroya)
+* [Akihiro Yamada](http://www.zerochan.net/Yamada+Akihiro)
+* [Takeshi Obata](http://www.zerochan.net/Obata+Takeshi)
+
+### Audio
+Upbeat, exciting and impactful. Prefer FM synth instruments and noises, again similar to early-to-mid-90s arcade and console games.
+
+Sharp and hard-hitting SFX. See:
+
+* [Shinobi III](https://youtu.be/uNGbAStPXZc)
+* [Thunder Force IV](https://youtu.be/DqgjqBDYufM)
+* [Chorensha 68k](https://youtu.be/7oXQcSN-8F8)
+
+Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://project2612.org/details.php?id=7)).
 
 ## Systematic Breakdown of Components
 
@@ -131,6 +153,27 @@ A rough outline of what systems will be required (for example, ones that will sh
 *Similar to the System Breakdown, but for visual assets, text and sound.*
 
 *Art Assets: List each major area of artwork (Player, Enemies, Worlds, UI/Menus, HUD, Effects), specifying roughly how detailed animations and states will be, and however much you know at this point about the pipeline/programs used.*
+
+### In-game
+
+* Objects
+	* Player
+		* [Player]
+		* Demonized women
+		* Bullets
+	* Humans
+		* Pikeman
+			* Spearhead bullet
+		* Archer
+			* Arrow
+		* Swordsman
+			* Slash bullet
+		* Engineer
+		* Princess
+		* King
+	* Vehicles
+* Stages
+* UI
 
 *Text Assets: Identify major areas (tutorial, tips, scripted dialogue/quests, dynamically presented dialogue, narration), and attempt to gauge the amount of effort required on each section.*
 
