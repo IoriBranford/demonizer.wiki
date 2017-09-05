@@ -1,6 +1,12 @@
-## Warning
+# Demonizer
+Game design by Iori Branford
 
-This page describes content that is best experienced in-game. Read with caution.
+## Spoiler Warning
+This page describes content that is best experienced in-game. Players should read with caution especially near late-game sections.
+
+## Contents
+
+[TOC]
 
 ## Intro
 
@@ -19,7 +25,7 @@ The outcast princess turned succubus must stop cruel Kingdom troops from slaught
 *1-2 paragraph description of each of the major characters. Mention in particular how they figure into the game itself, and the way the player will perceive them initially vs. once they get to know them.*
 
 ### [Player]
-[Player] is the player character and King [King]'s youngest daughter. On her 16th birthday she was caught in bed with [Lover], the gardener's son and her only friend through childhood. After his execution [Player] was exiled to the neighboring demon realm, where she joined the friendly monstergirls and became a succubus.
+[Player] is the player character and King [King]'s youngest daughter. On her 16th birthday she was caught in bed with [Lover], the gardener's son and her only friend (other than [Sister]) through childhood. After his execution, [Player] went into exile and eventually found her way to the neighboring demon realm, where she joined the friendly monstergirls and became a succubus.
 
 Her powers are incapacitating eye beams (primary weapon), capturing and holding men as spiritual energy sources, a demonic kiss for transforming women, and an explosive reaction (bomb) from mixing accumulated spiritual energy with her demonic energy. When she first repels a Kingdom attack with these powers, she gets the idea to counterattack and literally demonize her former people until the monstergirl massacre stops.
 
@@ -27,7 +33,7 @@ Her powers are incapacitating eye beams (primary weapon), capturing and holding 
 [Sister] is the older princess, heir to the throne, and a champion archer. She cares for [Player] and has always tried to be a good sister, but is assigned to lead the fight against [Player] and the monstergirls. Torn between love and duty, she appears at a few points in [Player]'s journey to discourage her advance, and to reluctantly fight her when she refuses to back down. As [Player] comes closer to her ultimate objective (the King), [Sister] grows increasingly desperate and fights her ever harder.
 
 ### [King]
-King [King] is [Player] and [Sister]'s father and mastermind of the war against the demon realm. He discovered [Player]'s affair, he put [Lover] to death, then secretly disowned and exiled [Player]. After [Player] ran off to the demon realm, [King] began his attack, ordering the troops to bring her back dead or alive.
+King [King] is [Player] and [Sister]'s father and mastermind of the war against the demon realm. He was the one who discovered [Player]'s affair, put [Lover] to death and secretly disowned and exiled [Player]. When [King] hears of [Player] returning as a succubus attacking the kingdom, he orders [Sister] to lead the defense against her.
 
 Should [Player] manage to confront [King], he won't be pleased to see her, but he has enough respect for her accomplishments to explain himself before the final battle. Over just two generations, the royal family have built up a poor warrior clan into a military and industrial powerhouse "serving" (actually served by) thousands of people. He detests not only monstergirls but their way of life, always indulging and relying on nature's benevolence with no ambition or endeavor of their own. He swears to strike her down before she drags his people back into the dirt.
 
@@ -42,10 +48,16 @@ Princess [Player] has fled into the demon realm after her best friend and lover 
 [Player] and her friends' party is interrupted by reports of Kingdom troops abducting and slaughtering monster girls. [Player] (and two fellow succubi?) ambushes them to stop the massacre, and discovers the thrill of bringing humans to her side, using her succubus powers to pacify and monsterize them for the first time. Eventually she encounters [Sister] leading the incursion. In an awkward reunion, [Sister] realizes it's too late to bring [Player] back, but is reluctant to fight her own sister. She tries warning off [Player], but [Player] will not allow her friends to come to harm. Likewise, [Player] begs [Sister] to call off the attack, but [Sister] is duty-bound to carry out the King's order. In the middle of their duel, [Sister] loses her nerve and ceases fire, but promises to return with a greater force. [Player] threatens to counterattack and monsterize the Kingdom if their attacks will not stop. [Sister] sympathizes, but warns [Player] that the Kingdom will spare no quarter, then flees.
 
 ### Stage 2
-[Player] attacks a small manor on the border of the Kingdom. The peasants fight back with cheap or improvised weapons. Eventually the lord and his guard arrive and engage [Player], but they are no match. Encouraged by their first victory, [Player] and her friends press on.
+[Player] attacks a small farming village on the border of the Kingdom. The peasants fight back with support from Kingdom troops. Eventually the lord and his guard arrive and engage [Player], but they are no match. Encouraged by their first victory, [Player] and her friends press on.
 
 ### Stage 3
+Two possibilities for this stage.
+
+#### Chapel
 [Player] chases the remaining peasants, defended by Kingdom patrols, through the woods to the nearest Order chapel. There [Player] first encounters Order priests with protective powers; defeating and capturing protected humans requires more risky tactics. At the altar, [Player] faces the high priest and his enhanced spiritual defenses. When the high priest is near the end of his power, he throws out a final massive attack and flees via a secret passage. Hearing girls screaming for help inside, [Player] follows.
+
+#### River
+[Player] travels upriver attacking fishing villages.
 
 ### Stage 4
 [Player] discovers an underground lab where research teams subject captive monster girls to experiments and interrogation. Some monster girls are confined in cages or chains; [Player] should destroy these on top of defeating the torturers. Other monster girls are mind-controlled into fighting [Player] and will self-destruct if defeated, so [Player] should defeat the controller instead. When [Player] rescues monster girls, they either flee, or fight alongside her. Late in the stage [Player] meets the mage in charge of research, who can put freed monster girls back under confinement or control, in which case [Player] should free them again in the same way as before.
@@ -55,21 +67,23 @@ Princess [Player] has fled into the demon realm after her best friend and lover 
 
 ### Stage 6
 [Player] enters the capital city. The city guard puts up heavy resistance with advanced weapons, hardened defenses and rapid ambushes.
+The city guard station
+The castle gates
 
 ### Stage 7
 Inside the castle [Player] must contend with the Royal Guard, the Kingdom's most elite fighting force. Guardsmen can not only block with shields, but parry her attacks with their own. The Order archbishop can not only shield his comrades, but revive defeated men given enough time. Archmages have perfected the monster-controlling techniques from Stage 3 and can turn [Player]'s friends against her; again the player should save them by defeating the controller. Women of the Guard are prepared to commit suicide or be euthanized to prevent their monsterization if defeated.
 
-At last [Player] reaches the throne room where King [King] and [Sister] are waiting. [Sister] tries to cut a deal with [Player] - she will join [Player] if [Player] ceases her attack on the Kingdom - but [King] traps [Sister] in a protective barrier. As much as it pains [King] to see his child monsterized and his kingdom falling, he grudgingly commends her courage and leadership. Nevertheless, a long and brutal battle ensues in which [King] barrages [Player] with massive attacks along with all of the Royal Guard's special techniques.
+At last [Player] reaches the throne room where King [King] and [Sister] are waiting. In desperation [Sister] offers to join [Player] if [Player] will stand down, but [King] traps [Sister] in a protective barrier. As much as it pains [King] to see his child monsterized and his kingdom falling, he grudgingly commends her courage and leadership. Nevertheless, a long and brutal battle ensues in which [King] barrages [Player] with massive attacks along with all of the Royal Guard's special techniques.
 
-When [Player] finally depletes [King]'s power, he lets himself into the barrier with [Sister], where he whispers a prayer and runs his sword through [Sister] and himself. Though [King] dies, [Sister] gets back on her feet, unaffected by what should be a fatal wound, and realizes what her father has really done. [Sister] cries out in protest, but a ray of light from the chief god himself falls on her, transforming her into an angel. Possessed with holy rage, [Sister] flies shrieking through the skylight above. [Player] follows.
+When [Player] finally depletes [King]'s power, he lets himself into the barrier with [Sister], where he whispers a prayer and runs his sword through [Sister] and himself. Though [King] dies, [Sister] gets back on her feet, unaffected by what should be a fatal wound, and realizes what her father has really done. [Sister] cries out in protest, but a ray of light from the Chief God Himself falls on her, transforming her into an angel. Possessed with holy rage, [Sister] flies shrieking through the skylight above. [Player] follows.
 
 ### Final Stage
 The vengeful angel [Sister] rains destruction upon human and demonic lands alike, intent on wiping the demon realm off the face of the world. [Player] chases her and a spectacular final battle ensues. At last [Player] prevails, [Sister]'s shredded wings fail and she starts to plummet back to earth. [Player] swoops down after [Sister] and saves her. Still enraged, [Sister] resists with all her remaining strength, but not enough to stop [Player] from joining lips with her. The resulting flash of alternating light and darkness can be seen for miles.
 
 ### Epilogue
-Back in the ruined city, the remnants of the Kingdom army come across [Player] and [Sister] facing each other. [Player] snarls uncharacteristic threats at her, but [Sister] orders the troops to stand down. They obey, trusting their new angel queen to win the day. [Player] and [Sister] duel a final time. It ends with [Sister] scoring a winning but not lethal hit. [Player] and her fellow succubi retreat, but promise to return. [Sister] and the remaining humans celebrate victory.
-The truth is revealed late that night after the celebrations end. [Sister] is preparing her bath when [Player] joins her, still sore from the training arrow that hit her. The bathwater washes the whitener out of [Sister]'s wings, revealing them to be black. [Player] and [Sister] spend the night catching up, planning their secret human/monster alliance, and just generally being together again.
-Very early the next morning [Player] visits the garden where she met [Lover]. She picks his favorite flowers, then leaves them at his grave before departing.
+Back in the ruined city, the remnants of the Kingdom army come across [Player] and [Sister] facing each other. They prepare to engage [Player] as she snarls uncharacteristic threats at [Sister], but [Sister] orders them to stand down. They obey, trusting their new angel queen to win the day. [Player] and [Sister] duel a final time. It ends with [Sister] scoring a winning but not lethal hit. [Player] and her fellow succubi retreat, but promise to return. [Sister] and the remaining humans celebrate victory.
+The truth is revealed late that night after the celebrations end. [Sister] is preparing her bath when [Player] joins her, still sore from the training arrow that hit her. The bathwater washes the whitener out of [Sister]'s wings, revealing them to be black. [Player] wants to spend the night with [Sister], catching up with each other and being together again, but [Sister] has to stand vigil over their father's body.
+The next morning, while [Sister] and her remaining people lay [King] to rest, [Player] visits the garden where she met [Lover]. She picks his favorite flowers, then leaves them at his grave before departing.
 
 ## Gameplay Description
 
@@ -86,7 +100,7 @@ Very early the next morning [Player] visits the garden where she met [Lover]. Sh
 *2-3 paragraphs describing the artistic style and feel. Cover actual in-game art, UI and menus and sound. Mocked up screenshots are preferred, if not, reference art.*
 
 ### Visual
-Overall fantastic and colorful. Diverse and saturated palette; cartoon shading with few shadows and minimal surface detail.
+Overall fantastic and colorful. Diverse and saturated palette; vivid cartoon shading with a minimum of shadows and surface details.
 
 Game graphics are early-to-mid-90s arcade and console style pixel art. In-game characters may be slightly super-deformed for better visibility. See:
 
@@ -113,7 +127,7 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 
 ## Systematic Breakdown of Components
 
-A rough outline of what systems will be required (for example, ones that will show up on most lists: 2D and/or 3D renderer, state machine, save/load system, UI system, collision system, particle system, etc). Include special features that, while they may not have their own system, will still need to be accounted for when creating systems (ie. day/night cycles, sound affecting gameplay, etc). If you will be using an API/SDK for a system, note it down - you'll still have to do some work learning/integrating the foreign system.
+*A rough outline of what systems will be required (for example, ones that will show up on most lists: 2D and/or 3D renderer, state machine, save/load system, UI system, collision system, particle system, etc). Include special features that, while they may not have their own system, will still need to be accounted for when creating systems (ie. day/night cycles, sound affecting gameplay, etc). If you will be using an API/SDK for a system, note it down - you'll still have to do some work learning/integrating the foreign system.*
 
 * LÖVE 2D game framework
 	* 2D rendering functions
@@ -181,7 +195,7 @@ A rough outline of what systems will be required (for example, ones that will sh
 
 ## Suggested Game Flow Diagram
 
-The intent of this section is to lay out, step by step, what the player experiences from as soon as they turn on the game until the end. While this can be generic and use a lot of loops (ie. Start Game -> Cutscene -> Tutorial -> loop(Cutscene -> Level -> Results Screen) -> End), it's probably a good idea to attempt to envisage how your game might be able to break up the monotony that is evident in that design. The great thing about this section is it gets you really thinking about what your game is and how it is presented, as opposed to the amalgam of disjointed ideas in your head. The deeper you get into this Game Flow Diagram, the more confident you will be about what your game is precisely made up of, and what the experience of playing it will be.
+*The intent of this section is to lay out, step by step, what the player experiences from as soon as they turn on the game until the end. While this can be generic and use a lot of loops (ie. Start Game -> Cutscene -> Tutorial -> loop(Cutscene -> Level -> Results Screen) -> End), it's probably a good idea to attempt to envisage how your game might be able to break up the monotony that is evident in that design. The great thing about this section is it gets you really thinking about what your game is and how it is presented, as opposed to the amalgam of disjointed ideas in your head. The deeper you get into this Game Flow Diagram, the more confident you will be about what your game is precisely made up of, and what the experience of playing it will be.*
 
 * Title - player choices:
 	* Start new game
@@ -218,8 +232,6 @@ The intent of this section is to lay out, step by step, what the player experien
 * Epilogue
 * Game Results
 	* When done, return to Title
-* Challenge Stage - as a normal stage except:
-	* Limited time to clear - if time runs out, Game Over
 
 ## Suggested Project Timeline
 
@@ -229,7 +241,12 @@ The intent of this section is to lay out, step by step, what the player experien
 
 *This final section is a bit of an amalgam of everything that didn't fit in the sections before hand. It's an appendix of all of the things that you didn't think were necessarily core to the game, but you'd like to consider along the way. It's also for alternate possibilities - for instance, if you had two main characters in mind, put the better one in the main document, and then the alternate here. Finally, if you have any ideas that you're not sure about, but would like to prototype, then this is the place for that stuff as well.*
 
-
+* Extra stages
+    * "Caravan" time attack
+    * Exercises
+    * Minigames
+* Gallery
+    * Collectible cards of captured humans
 
 *And finally, a few general bits of advice:*
 
@@ -237,4 +254,4 @@ The intent of this section is to lay out, step by step, what the player experien
 
 *Don't be hesitant to name check other games; it's often the best way to get across a point to yourself/your team members. That said, don't make that all your document is. ("The wit of Grim Fandango meets COD4-quality FPS meets LBP user-creation" sounds great, but doesn't explain what you're doing or how you're going to do it.)*
 
-*Write well. Just because this is for your team's personal use doesn't mean that you shouldn't try to make it as readable and expressive as possible - remember, this is the document that you'll be looking back on during development to try to recapture the feelings and ideas you had about the project in the first place.*
+*

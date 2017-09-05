@@ -1,0 +1,9 @@
+*~
+*.swp
+*.swo
+history.db
+
+*.love
+bin*/
+
+**/ignore/**/*
