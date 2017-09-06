@@ -37,7 +37,9 @@ Should [Player] manage to confront [King], he won't be pleased to see her, but h
 Princess [Player] has fled into the demon realm after her best friend and lover was put to death. Intoxicated by the realm's demonic energy, [Player] collapses, and monster girls find her and close in on her. But she discovers their true nature as they care for and comfort her instead of viciously devouring her. One of them, a motherly succubus, gives [Player] a kiss that transforms her into a new succubus. Thus [Player] joins the monster girl family.
 
 ### Stage 1
-[Player] and her friends' party is interrupted by reports of Kingdom troops abducting and slaughtering monster girls. [Player] (and two fellow succubi?) ambushes them to stop the massacre, and discovers the thrill of bringing humans to her side, using her succubus powers to pacify and monsterize them for the first time. Eventually she encounters [Sister] leading the incursion. In an awkward reunion, [Sister] realizes it's too late to bring [Player] back, but is reluctant to fight her own sister. She tries warning off [Player], but [Player] will not allow her friends to come to harm. Likewise, [Player] begs [Sister] to call off the attack, but [Sister] is duty-bound to carry out the King's order. In the middle of their duel, [Sister] loses her nerve and ceases fire, but promises to return with a greater force. [Player] threatens to counterattack and monsterize the Kingdom if their attacks will not stop. [Sister] sympathizes, but warns [Player] that the Kingdom will spare no quarter, then flees.
+[Player] and her friends' party is interrupted by reports of Kingdom troops abducting and slaughtering monster girls. [Player] (and two fellow succubi?) ambushes them to stop the massacre, and discovers the thrill of bringing humans to her side, using her succubus powers to pacify and monsterize them for the first time. Eventually she encounters [Sister] leading the incursion.
+
+In an awkward reunion, [Sister] realizes it's too late to bring [Player] back, but is reluctant to fight her own sister. She tries warning off [Player], but [Player] will not allow her friends to come to harm. Likewise, [Player] begs [Sister] to call off the attack, but [Sister] is duty-bound to carry out the King's order. In the middle of their duel, [Sister] loses her nerve and ceases fire, but promises to return with a greater force. [Player] threatens to counterattack and monsterize the Kingdom if their attacks will not stop. [Sister] sympathizes, but warns [Player] that the Kingdom will spare no quarter, then flees.
 
 ### Stage 2
 [Player] attacks a small farming village on the border of the Kingdom. The peasants fight back with support from Kingdom troops. Eventually the lord and his guard arrive and engage [Player], but they are no match. Encouraged by their first victory, [Player] and her friends press on.
@@ -59,8 +61,10 @@ Two possibilities for this stage.
 
 ### Stage 6
 [Player] enters the capital city. The city guard puts up heavy resistance with advanced weapons, hardened defenses and rapid ambushes.
-The city guard station
-The castle gates
+
+[The city guard station]
+
+[The castle gates]
 
 ### Stage 7
 Inside the castle [Player] must contend with the Royal Guard, the Kingdom's most elite fighting force. Guardsmen can not only block with shields, but parry her attacks with their own. The Order archbishop can not only shield his comrades, but revive defeated men given enough time. Archmages have perfected the monster-controlling techniques from Stage 3 and can turn [Player]'s friends against her; again the player should save them by defeating the controller. Women of the Guard are prepared to commit suicide or be euthanized to prevent their monsterization if defeated.
@@ -72,9 +76,12 @@ When [Player] finally depletes [King]'s power, he lets himself into the barrier 
 ### Final Stage
 The vengeful angel [Sister] rains destruction upon human and demonic lands alike, intent on wiping the demon realm off the face of the world. [Player] chases her and a spectacular final battle ensues. At last [Player] prevails, [Sister]'s shredded wings fail and she starts to plummet back to earth. [Player] swoops down after [Sister] and saves her. Still enraged, [Sister] resists with all her remaining strength, but not enough to stop [Player] from joining lips with her. The resulting flash of alternating light and darkness can be seen for miles.
 
-### Epilogue
+### Bonus Stage
 Back in the ruined city, the remnants of the Kingdom army come across [Player] and [Sister] facing each other. They prepare to engage [Player] as she snarls uncharacteristic threats at [Sister], but [Sister] orders them to stand down. They obey, trusting their new angel queen to win the day. [Player] and [Sister] duel a final time. It ends with [Sister] scoring a winning but not lethal hit. [Player] and her fellow succubi retreat, but promise to return. [Sister] and the remaining humans celebrate victory.
-The truth is revealed late that night after the celebrations end. [Sister] is preparing her bath when [Player] joins her, still sore from the training arrow that hit her. The bathwater washes the whitener out of [Sister]'s wings, revealing them to be black. [Player] wants to spend the night with [Sister], catching up with each other and being together again, but [Sister] has to stand vigil over their father's body.
+
+### Epilogue
+The truth is revealed late that night after the celebrations end. [Sister] is preparing her bath when [Player] joins her, still sore from the training arrow that hit her. The bathwater washes the whitener out of [Sister]'s wings, revealing them to be black. [Player] wants to spend the night with [Sister], catching up with each other and being together again, but [Sister] has to lead the vigil for their late father.
+
 The next morning, while [Sister] and her remaining people lay [King] to rest, [Player] visits the garden where she met [Lover]. She picks his favorite flowers, then leaves them at his grave before departing.
 
 ## Gameplay Description
@@ -182,6 +189,10 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 * Game Over if player destroyed - player choices:
 	* Restart current stage
 	* End game, go to game results
+* Bonus Stage - fake battle with [Sister]
+    * Survive as long as possible
+    * [Sister] is invulnerable and grows more difficult over time
+    * Extra points for time survived and shots landed on [Sister]
 * Epilogue
 * Game Results
 	* When done, return to Title
