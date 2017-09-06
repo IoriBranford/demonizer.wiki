@@ -10,10 +10,6 @@ This page describes content that is best experienced in-game. Players should rea
 
 ## Intro
 
-*1 paragraph description of the game. Describe your game in as few words as possible, as if you only had seven seconds to explain it to somebody. Attempt to capture the feel of the game - general enthusiasm ("This is a fantastic and exciting 3D platforming game!") is less valuable than text written in-theme, such as:*
-
-*The dame's gone missing, and, just like always, you're to blame. Now you've gotta beat your way through an undead horde before she's sacrificed to Zombie Jesus... and you didn't even get to eat breakfast. The Battle for Zombie Breakfast is a horror/noir 2D side-scrolling beat-em-up starring Isaiah Stakes.*
-
 The outcast princess turned succubus must stop cruel Kingdom troops from slaughtering friendly monstergirls in this 90s-arcade-style vertical shooting and man-catching challenge.
 
 * Blow up war machines and break the soldiers' will with hot demonic seduction blasts
@@ -21,8 +17,6 @@ The outcast princess turned succubus must stop cruel Kingdom troops from slaught
 * Charge up a massive spiritual/demonic explosion to flush out soldiers in hiding
 
 ## Character Bios
-
-*1-2 paragraph description of each of the major characters. Mention in particular how they figure into the game itself, and the way the player will perceive them initially vs. once they get to know them.*
 
 ### [Player]
 [Player] is the player character and King [King]'s youngest daughter. On her 16th birthday she was caught in bed with [Lover], the gardener's son and her only friend (other than [Sister]) through childhood. After his execution, [Player] went into exile and eventually found her way to the neighboring demon realm, where she joined the friendly monstergirls and became a succubus.
@@ -38,8 +32,6 @@ King [King] is [Player] and [Sister]'s father and mastermind of the war against 
 Should [Player] manage to confront [King], he won't be pleased to see her, but he has enough respect for her accomplishments to explain himself before the final battle. Over just two generations, the royal family have built up a poor warrior clan into a military and industrial powerhouse "serving" (actually served by) thousands of people. He detests not only monstergirls but their way of life, always indulging and relying on nature's benevolence with no ambition or endeavor of their own. He swears to strike her down before she drags his people back into the dirt.
 
 ## Rough Plot
-
-*4-6 paragraphs. With as little backstory as possible, describe the game from start to finish. Include a rough breakdown of what is cutscene, what is gameplay, etc. With each part of the plot, it should be obvious how it will be presented in the game itself.*
 
 ### Prologue
 Princess [Player] has fled into the demon realm after her best friend and lover was put to death. Intoxicated by the realm's demonic energy, [Player] collapses, and monster girls find her and close in on her. But she discovers their true nature as they care for and comfort her instead of viciously devouring her. One of them, a motherly succubus, gives [Player] a kiss that transforms her into a new succubus. Thus [Player] joins the monster girl family.
@@ -87,8 +79,6 @@ The next morning, while [Sister] and her remaining people lay [King] to rest, [P
 
 ## Gameplay Description
 
-*1-2 paragraphs describing each distinct mode of gameplay, starting with core gameplay. For instance, Half Life 2 would first describe general running around and shooting, then twists on the core gameplay (such as the gravity gun), then vehicle sequences.*
-
 * You are in a playfield that moves along a fixed path through the stage. When the playfield reaches an enemy encounter trigger, the associated enemies enter the playfield.
 * Move within the playfield to dodge enemy fire and shoot the enemy down with seductive eye beams. You are destroyed if the enemy lands a single hit on you, but if you have a spare life, you can respawn and your wingmen will rejoin you.
 * Touch defeated human enemies to capture them. Capture men to score points and gather energy for your bomb attack. Capture women to turn them into succubi who join you. They either fight alongside you as wingmen, or wait in reserve to do so.
@@ -96,8 +86,6 @@ The next morning, while [Sister] and her remaining people lay [King] to rest, [P
 * You win the stage when you defeat the powerful enemy at the end.
 
 ## Artistic Style Outline
-
-*2-3 paragraphs describing the artistic style and feel. Cover actual in-game art, UI and menus and sound. Mocked up screenshots are preferred, if not, reference art.*
 
 ### Visual
 Overall fantastic and colorful. Diverse and saturated palette; vivid cartoon shading with a minimum of shadows and surface details.
@@ -126,8 +114,6 @@ Sharp and hard-hitting SFX. See:
 Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://project2612.org/details.php?id=7)).
 
 ## Systematic Breakdown of Components
-
-*A rough outline of what systems will be required (for example, ones that will show up on most lists: 2D and/or 3D renderer, state machine, save/load system, UI system, collision system, particle system, etc). Include special features that, while they may not have their own system, will still need to be accounted for when creating systems (ie. day/night cycles, sound affecting gameplay, etc). If you will be using an API/SDK for a system, note it down - you'll still have to do some work learning/integrating the foreign system.*
 
 * LÖVE 2D game framework
 	* 2D rendering functions
@@ -162,40 +148,7 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 		* Points for defeating and capturing enemy
 		* Capturing men increases capture points multiplier
 
-## Asset Breakdown
-
-*Similar to the System Breakdown, but for visual assets, text and sound.*
-
-*Art Assets: List each major area of artwork (Player, Enemies, Worlds, UI/Menus, HUD, Effects), specifying roughly how detailed animations and states will be, and however much you know at this point about the pipeline/programs used.*
-
-### In-game
-
-* Objects
-	* Player
-		* [Player]
-		* Demonized women
-		* Bullets
-	* Humans
-		* Pikeman
-			* Spearhead bullet
-		* Archer
-			* Arrow
-		* Swordsman
-			* Slash bullet
-		* Engineer
-		* Princess
-		* King
-	* Vehicles
-* Stages
-* UI
-
-*Text Assets: Identify major areas (tutorial, tips, scripted dialogue/quests, dynamically presented dialogue, narration), and attempt to gauge the amount of effort required on each section.*
-
-*Sound Assets: Similarly, the major areas (In-game sound, UI/HUD feedback sound, music, voice) should be detailed and described.*
-
 ## Suggested Game Flow Diagram
-
-*The intent of this section is to lay out, step by step, what the player experiences from as soon as they turn on the game until the end. While this can be generic and use a lot of loops (ie. Start Game -> Cutscene -> Tutorial -> loop(Cutscene -> Level -> Results Screen) -> End), it's probably a good idea to attempt to envisage how your game might be able to break up the monotony that is evident in that design. The great thing about this section is it gets you really thinking about what your game is and how it is presented, as opposed to the amalgam of disjointed ideas in your head. The deeper you get into this Game Flow Diagram, the more confident you will be about what your game is precisely made up of, and what the experience of playing it will be.*
 
 * Title - player choices:
 	* Start new game
@@ -233,13 +186,7 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 * Game Results
 	* When done, return to Title
 
-## Suggested Project Timeline
-
-*Here's where we get to the part where hearts break and tempers are lost - laying out a rough schedule for the game's development that utilizes the breakdowns that were made earlier in the document. Schedule aggressively, but be realistic - you're probably not going to get all of your menus in and working in a day. You don't have to be specific about where and when - the most important information to end up with here is the number of work hours per team member required, and exactly who will be responsible for what.*
-
 ## Additional Ideas and Possibilities
-
-*This final section is a bit of an amalgam of everything that didn't fit in the sections before hand. It's an appendix of all of the things that you didn't think were necessarily core to the game, but you'd like to consider along the way. It's also for alternate possibilities - for instance, if you had two main characters in mind, put the better one in the main document, and then the alternate here. Finally, if you have any ideas that you're not sure about, but would like to prototype, then this is the place for that stuff as well.*
 
 * Extra stages
     * "Caravan" time attack
@@ -247,11 +194,3 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
     * Minigames
 * Gallery
     * Collectible cards of captured humans
-
-*And finally, a few general bits of advice:*
-
-*Be thorough, but don't be absolute. Remember that everything must be allowed to change and evolve over the course of the project, and the design document is a general description more than a blueprint. If you end up with a totally different game to the one that you laid out in the design document, as long as it's better it doesn't really matter.*
-
-*Don't be hesitant to name check other games; it's often the best way to get across a point to yourself/your team members. That said, don't make that all your document is. ("The wit of Grim Fandango meets COD4-quality FPS meets LBP user-creation" sounds great, but doesn't explain what you're doing or how you're going to do it.)*
-
-*
