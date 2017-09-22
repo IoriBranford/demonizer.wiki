@@ -29,7 +29,7 @@ Her powers are incapacitating eye beams (primary weapon), capturing and holding 
 ### [King]
 King [King] is [Player] and [Sister]'s father and mastermind of the war against the demon realm. He was the one who discovered [Player]'s affair, put [Lover] to death and secretly disowned and exiled [Player]. When [King] hears of [Player] returning as a succubus attacking the kingdom, he orders [Sister] to lead the defense against her.
 
-Should [Player] manage to confront [King], he won't be pleased to see her, but he has enough respect for her accomplishments to explain himself before the final battle. Over just two generations, the royal family have built up a poor warrior clan into a military and industrial powerhouse "serving" (actually served by) thousands of people. He detests not only monstergirls but their way of life, always indulging and relying on nature's benevolence with no ambition or endeavor of their own. He swears to strike her down before she drags his people back into the dirt.
+Should [Player] manage to confront [King], he won't be pleased to see her, but he has enough respect for her accomplishments to explain himself before the final battle. Over just two generations, the royal family have built up a poor warrior clan into a military and industrial powerhouse serving thousands of people. He detests not only monstergirls but their way of life, always indulging and relying on nature's benevolence with no ambition or endeavor of their own. He swears to strike her down before she drags his people back into the dirt.
 
 ## Rough Plot
 
@@ -51,7 +51,7 @@ Two possibilities for this stage.
 [Player] chases the remaining peasants, defended by Kingdom patrols, through the woods to the nearest Order chapel. There [Player] first encounters Order priests with protective powers; defeating and capturing protected humans requires more risky tactics. At the altar, [Player] faces the high priest and his enhanced spiritual defenses. When the high priest is near the end of his power, he throws out a final massive attack and flees via a secret passage. Hearing girls screaming for help inside, [Player] follows.
 
 #### River
-[Player] travels upriver attacking fishing villages.
+[Player] travels upriver attacking fishing villages. Squads of militia attack from boats.
 
 ### Stage 4
 [Player] discovers an underground lab where research teams subject captive monster girls to experiments and interrogation. Some monster girls are confined in cages or chains; [Player] should destroy these on top of defeating the torturers. Other monster girls are mind-controlled into fighting [Player] and will self-destruct if defeated, so [Player] should defeat the controller instead. When [Player] rescues monster girls, they either flee, or fight alongside her. Late in the stage [Player] meets the mage in charge of research, who can put freed monster girls back under confinement or control, in which case [Player] should free them again in the same way as before.
@@ -67,7 +67,7 @@ Two possibilities for this stage.
 [The castle gates]
 
 ### Stage 7
-Inside the castle [Player] must contend with the Royal Guard, the Kingdom's most elite fighting force. Guardsmen can not only block with shields, but parry her attacks with their own. The Order archbishop can not only shield his comrades, but revive defeated men given enough time. Archmages have perfected the monster-controlling techniques from Stage 3 and can turn [Player]'s friends against her; again the player should save them by defeating the controller. Women of the Guard are prepared to commit suicide or be euthanized to prevent their monsterization if defeated.
+Inside the castle [Player] must contend with the Royal Guard, the Kingdom's most elite fighting force. Guardsmen can not only block with shields, but parry her attacks with their own. The Order archbishop can not only shield his comrades, but revive defeated men given enough time. Archmages have perfected the monster-controlling techniques from Stage 4 and can turn [Player]'s friends against her; again the player should save them by defeating the controller. Women of the Guard are prepared to commit suicide or be euthanized to prevent their monsterization if defeated.
 
 At last [Player] reaches the throne room where King [King] and [Sister] are waiting. In desperation [Sister] offers to join [Player] if [Player] will stand down, but [King] traps [Sister] in a protective barrier. As much as it pains [King] to see his child monsterized and his kingdom falling, he grudgingly commends her courage and leadership. Nevertheless, a long and brutal battle ensues in which [King] barrages [Player] with massive attacks along with all of the Royal Guard's special techniques.
 
@@ -82,7 +82,7 @@ Back in the ruined city, the remnants of the Kingdom army come across [Player] a
 ### Epilogue
 The truth is revealed late that night after the celebrations end. [Sister] is preparing her bath when [Player] joins her, still sore from the training arrow that hit her. The bathwater washes the whitener out of [Sister]'s wings, revealing them to be black. [Player] wants to spend the night with [Sister], catching up with each other and being together again, but [Sister] has to lead the vigil for their late father.
 
-The next morning, while [Sister] and her remaining people lay [King] to rest, [Player] visits the garden where she met [Lover]. She picks his favorite flowers, then leaves them at his grave before departing.
+The next morning, while [Sister] and her remaining people lay [King] to rest, [Player] visits the garden where she met [Lover]. She picks his favorite flowers, then leaves them at his grave before returning to the monster realm.
 
 ## Gameplay Description
 
@@ -185,14 +185,17 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 	* Continue to final stage
 * Final Stage
 	* Final boss
-	* If final boss destroyed, epilogue
+	* If final boss destroyed, Bonus Stage
 * Game Over if player destroyed - player choices:
 	* Restart current stage
 	* End game, go to game results
 * Bonus Stage - fake battle with [Sister]
     * Survive as long as possible
     * [Sister] is invulnerable and grows more difficult over time
-    * Extra points for time survived and shots landed on [Sister]
+    * When player hit:
+	    * Bonus for time survived and shots landed on [Sister]
+	    * Bonus for extra lives remaining
+	    * Continue to Epilogue
 * Epilogue
 * Game Results
 	* When done, return to Title
