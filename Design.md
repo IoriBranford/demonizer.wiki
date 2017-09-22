@@ -156,6 +156,51 @@ Fun 90s rock-and-roll inspired soundtrack (see [Battle Mania Daiginjou](http://p
 		* Capturing men increases capture points multiplier
 
 ## Suggested Game Flow Diagram
+### Application
+```flow
+st=>start: Start
+ttl=>subroutine: Title
+new=>condition: New Game?
+pro=>operation: Prologue
+tut=>operation: Tutorial
+game=>subroutine: Game
+won=>condition: Game Won?
+epi=>operation: Epilogue
+res=>operation: Results
+
+st->ttl->new
+new(yes)->pro->tut->game
+new(no)->game->won
+won(yes)->epi->res(left)->ttl
+won(no)->ttl
+```
+
+### Game
+```flow
+st=>start: Game Start
+stg=>subroutine: Stage
+stgclr=>condition: Stage Clear?
+cnt=>condition: Retry Stage?
+stgpenult=>condition: Penultimate Stage?
+stgfinalintro=>operation: Final Stage Intro
+stgfinal=>condition: Final Stage?
+stgbonus=>condition: Bonus Stage?
+stgbonusintro=>operation: Bonus Stage Intro
+win=>end: Game Won
+lose=>end: Game Lost
+
+st->stg->stgclr
+stgclr(no)->cnt
+stgclr(yes)->stgpenult
+stgpenult(yes)->stgfinalintro(left)->stg
+stgpenult(no)->stgfinal
+stgfinal(yes)->stgbonusintro(left)->stg
+stgfinal(no)->stgbonus
+stgbonus(yes)->win
+stgbonus(no)->stg
+cnt(yes)->stg
+cnt(no,down)->lose
+```
 
 * Title - player choices:
 	* Start new game
