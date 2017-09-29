@@ -1,4 +1,1 @@
-Welcome to the demonizer wiki!
-
-* Play Manual
-* Edit Manual
+Developer documentation at https://ioribranford.github.io/demonizer/
