@@ -1,1 +1,1 @@
-Developer documentation at https://ioribranford.github.io/demonizer/
+Developer documentation at https://ioribranford.gitlab.io/demonizer-doc/
